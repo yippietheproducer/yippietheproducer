@@ -15,10 +15,10 @@ contract (~20 h/week)** work in TypeScript/React/Node, Python, or LLM/agent syst
 - **Producer outreach platform** — Electron + React + Flask + PostgreSQL + Redis + AWS,
   sent 100K+ emails.
 - **[job-search-swarm](https://github.com/yippietheproducer/job-search-swarm)** — a
-  deterministic job-search engine: a 192-worker host-partitioned swarm, a
+  deterministic job-search engine: a 128-worker host-partitioned swarm (per-host semaphores), a
   funding-news → ATS arbitrage, 12 months of founder-posted ads, and the findings that
-  overturned its own conclusions (9 silently-ignored API filters, a category blind spot
-  that made a real market look empty, 4 unit traps). **238 tests.**
+  overturned its own conclusions (10 silently-ignored API filters across 6 sources, a category blind spot
+  that made a real market look empty, 4 unit traps). **240 tests.**
 
 **How I work:** fetch once and filter many times, so iterating never re-hammers someone
 else's servers · never drop a result silently — a missing lane, a ragged row, an errored
